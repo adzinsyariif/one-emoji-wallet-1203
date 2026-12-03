@@ -1,6 +1,6 @@
 import os
 
-ENTRY = '🫠'
+ENTRY = '🪦'
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
